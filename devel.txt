@@ -6,7 +6,7 @@ flake8
 coveralls
 kiwitcms-django-plugin
 parameterized
-PyGithub>=2.10.0
+PyGithub>=2.11.0
 pylint
 pylint-django
 psycopg>=3.3.9
